@@ -1,23 +1,37 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Menu - BiteBox</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Allura&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/about.css">
+    <link rel="stylesheet" href="css/menu.css">
+    <title>About - BiteBox</title>
 </head>
+
 <body>
     <header>
-    <img src="assets/images/logo.png" alt="BiteBox Logo" width="150">
+        <img src="assets/images/logo.png" alt="BiteBox Logo" width="150" class="logo">
         <nav>
             <!-- Navigation -->
-            <a href="index.html">Home</a> |
-            <a href="menu.html">Menu</a> |
-            <a href="about.html">About</a> |
-            <a href="contact.html">Contact</a> |
-            <a href="cart.html">Cart</a>
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="cart.html" class="cart-icon">
+                <span class="cart-wrapper">
+                    <img src="assets/icons/cart.png" alt="Cart Icon">
+                    <span id="cart-count">0</span>
+                </span>
+            </a>
         </nav>
     </header>
     <!-- Menu Hero -->
+
     <section id="menu-hero">
         <h1>Explore Our Delicious Menu</h1>
         <p>
@@ -30,30 +44,30 @@
     <section id="categories">
         <h3>Browse Categories</h3>
         <div>
-        <article>
-            <img src="assets/images/pizza.png" alt="Pizza" width="120" height="120">
-            <h3>Pizza</h3>
-        </article>
+            <article>
+                <img src="assets/images/pizza.png" alt="Pizza" width="120" height="120">
+                <h3>Pizza</h3>
+            </article>
 
-        <article>
-            <img src="assets/images/burger.png" alt="Burger" width="120" height="120">
-            <h3>Burger</h3>
-        </article>
+            <article>
+                <img src="assets/images/burger.png" alt="Burger" width="120" height="120">
+                <h3>Burger</h3>
+            </article>
 
-        <article>
-            <img src="assets/images/pasta.png" alt="Pasta" width="120" height="120">
-            <h3>Pasta</h3>
-        </article>
+            <article>
+                <img src="assets/images/pasta.png" alt="Pasta" width="120" height="120">
+                <h3>Pasta</h3>
+            </article>
 
-        <article>
-            <img src="assets/images/biryani.png" alt="Biryani" width="120" height="120">
-            <h3>Biryani</h3>
-        </article>
+            <article>
+                <img src="assets/images/biryani.png" alt="Biryani" width="120" height="120">
+                <h3>Biryani</h3>
+            </article>
 
-        <article>
-            <img src="assets/images/dessert.png" alt="Dessert" width="120" height="120">
-            <h3>Dessert</h3>
-        </article>
+            <article>
+                <img src="assets/images/dessert.png" alt="Dessert" width="120" height="120">
+                <h3>Dessert</h3>
+            </article>
         </div>
     </section>
 
@@ -66,7 +80,7 @@
             <p><strong>₹249</strong></p>
             <button> Add to Cart </button>
         </article>
-        
+
         <article>
             <img src="assets/images/burger.png" alt="Chicken Burger" width="220">
             <h3>Cheese Burger</h3>
@@ -134,10 +148,10 @@
 
     <img src="assets/images/pasta.png" alt="Pasta" width="250" height="180">
     <h3>Creamy White Sauce Pasta</h3>
-    <p>	Rich and creamy pasta prepared with fresh herbs and vegetables.</p>
+    <p> Rich and creamy pasta prepared with fresh herbs and vegetables.</p>
 
     <h2>Restaurant Menu</h2>
-    <table border="1", cellpadding="10", cellspacing="0">
+    <table border="1" , cellpadding="10" , cellspacing="0">
         <thead>
             <tr>
                 <th>Category</th>
@@ -152,7 +166,7 @@
                 <td>Veg Pizza</td>
                 <td> 299</td>
                 <td>Available</td>
-                </tr>
+            </tr>
             <tr>
                 <td>Farmhouse Pizza</td>
                 <td>349</td>
@@ -233,65 +247,66 @@
 
 
     <footer>
-    <!-- Footer Logo Section -->
-    <section>
-        <img src="assets/images/logo.png" alt="BiteBox Logo" width="180">
-        <p>
-            Delicious food delivered to your doorstep.
-            Fresh, fast and tasty!
-        </p>
+        <!-- Footer Logo Section -->
+        <section>
+            <img src="assets/images/logo.png" alt="BiteBox Logo" width="180">
+            <p>
+                Delicious food delivered to your doorstep.
+                Fresh, fast and tasty!
+            </p>
 
-        <a href="#"><img src="" alt="Facebook" width="35" height="35"></a>
-        <a href="#"><img src="" alt="Instagram" width="35" height="35"></a>
-        <a href="#"><img src="" alt="Twitter" width="35" height="35"></a>
-        <a href="#"><img src="" alt="YouTube" width="35" height="35"></a>
-    </section>
+            <a href="#"><img src="" alt="Facebook" width="35" height="35"></a>
+            <a href="#"><img src="" alt="Instagram" width="35" height="35"></a>
+            <a href="#"><img src="" alt="Twitter" width="35" height="35"></a>
+            <a href="#"><img src="" alt="YouTube" width="35" height="35"></a>
+        </section>
 
-    <!-- Quick Links -->
-    <section>
-        <h3></h3>
-        <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="menu.html">Menu/a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="contact.html">Contact</a></li>
-            <li><a href="care.html">Care</a></li>
-        </ul>
-    </section>
-    <hr>
-    <!-- Customer Service Section -->
-    <section>
-        <h3>Customer Service</h3>
-        <ul>
-            <li>Track Order</li>
-            <li>FAQs</li>
-            <li>Shipping Policy</li>
-            <li>Return Policy</li>
-            <li>Terms & Conditions</li>
-        </ul>
-    </section>
-    <hr>
+        <!-- Quick Links -->
+        <section>
+            <h3></h3>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu/a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="care.html">Care</a></li>
+            </ul>
+        </section>
+        <hr>
+        <!-- Customer Service Section -->
+        <section>
+            <h3>Customer Service</h3>
+            <ul>
+                <li>Track Order</li>
+                <li>FAQs</li>
+                <li>Shipping Policy</li>
+                <li>Return Policy</li>
+                <li>Terms & Conditions</li>
+            </ul>
+        </section>
+        <hr>
 
-    <!-- Contact Info -->
-    <section>  
-        <h3>Contact US</h3>
-        <p>📞 Phone :  +91 98765 43210 </p>
-        <p>✉ Email : contact@bitebox.com</p>
-        <p>📍 123 Food Street, Mumbai, Maharashtra 400001</p>
-    </section>
-    <hr>
+        <!-- Contact Info -->
+        <section>
+            <h3>Contact US</h3>
+            <p>📞 Phone : +91 98765 43210 </p>
+            <p>✉ Email : contact@bitebox.com</p>
+            <p>📍 123 Food Street, Mumbai, Maharashtra 400001</p>
+        </section>
+        <hr>
 
-    <section>
-        <h3>Payment Methods</h3>
-        <img src="assets/images/visa.png" alt="Visa" width="60">
-        <img src="assets/images/mastercard.png" alt="MasterCard" width="60">
-        <img src="assets/images/upi.png" alt="UPI" width="60">
-        <img src="assets/images/paytm.png"  alt="Paytm" width="60">
-    </section>
-    <hr>
+        <section>
+            <h3>Payment Methods</h3>
+            <img src="assets/images/visa.png" alt="Visa" width="60">
+            <img src="assets/images/mastercard.png" alt="MasterCard" width="60">
+            <img src="assets/images/upi.png" alt="UPI" width="60">
+            <img src="assets/images/paytm.png" alt="Paytm" width="60">
+        </section>
+        <hr>
 
-    <p>@ 2026 BiteBox</p>
+        <p>@ 2026 BiteBox</p>
     </footer>
 
 </body>
+
 </html>

@@ -1,151 +1,205 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Allura&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/about.css">
     <title>About - BiteBox</title>
 </head>
+
 <body>
     <header>
-    <img src="assets/images/logo.png" alt="BiteBox Logo" width="150">
+        <img src="assets/images/logo.png" alt="BiteBox Logo" width="150" class="logo">
         <nav>
             <!-- Navigation -->
-            <a href="index.html">Home</a> |
-            <a href="menu.html">Menu</a> |
-            <a href="about.html">About</a> |
-            <a href="contact.html">Contact</a> |
-            <a href="cart.html">Cart</a>
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="cart.html" class="cart-icon">
+                <span class="cart-wrapper">
+                    <img src="assets/icons/cart.png" alt="Cart Icon">
+                    <span id="cart-count">0</span>
+                </span>
+            </a>
         </nav>
     </header>
 
     <section id="about-hero">
         <div class="hero-content">
-            <h2>About BiteBox</h2>
+            <h2><span>About</span><br>BiteBox</h2>
             <p> Serving Happiness Since 2025 </p>
+            <hr>
         </div>
     </section>
+
     <!-- our story section -->
     <section id="story">
-    <h2>Our Story</h2>
         <article>
-            <img src="assets/images/" alt="" width="500">
+            <img src="assets/images/restaurant.png" alt="" width="500">
 
-        <div>
-            <h3>Every Meal Has A Story</h3>
-            <p>
-                BiteBox was founded with a simple goal —
-                to serve fresh, delicious food using quality
-                ingredients and authentic recipes.
-            </p>
+            <div class="story-content">
+                <small>Our Story</small>
+                <h2>Every Meal Has <span>A Story</span></h2>
+                <p>
+                    BiteBox was founded with a simple goal —
+                    to serve fresh, delicious food using quality
+                    ingredients and authentic recipes.
+                </p>
 
-            <p>
-                What started as a small kitchen has now
-                grown into a trusted food destination loved
-                by thousands of happy customers.
-            </p>
-        </div>
+                <p>
+                    What started as a small kitchen has now
+                    grown into a trusted food destination loved
+                    by thousands of happy customers.
+                </p>
+
+
+                <div class="story-features">
+                    <article>
+                        <div class="feature-icon">
+                            <img src="assets/icons/fresh.png" alt="Fresh" width="26">
+                        </div>
+                        <div>
+                            <h4>Fresh</h4>
+                            <p>Ingredients</p>
+                        </div>
+                    </article>
+
+                    <article>
+                        <div class="feature-icon">
+                            <img src="assets/icons/heart.png" alt="Heart" width="26">
+                        </div>
+                        <div>
+                            <h4>Made with</h4>
+                            <p>Passion</p>
+                        </div>
+                    </article>
+
+                    <article>
+                        <div class="feature-icon">
+                            <img src="assets/icons/group.png" alt="Customers" width="26">
+                        </div>
+                        <div>
+                            <h4>Loved by</h4>
+                            <p>Thousands</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
         </article>
     </section>
-    <!-- <p> 
-        BiteBox started with a simple mission—to serve fresh, delicious meals 
-        prepared with quality ingredients and delivered with exceptional 
-        service. Every meal is crafted with care to bring happiness to our 
-        customers.
-    </p> -->
-    
+
     <!--Vision and mission Section-->
     <section id="mission-vision">
-        <h2>Our Mission & Vision</h2>
         <div>
             <article>
-                <h3>Our Mission</h3>
-                <p> To serve fresh, delicious, and high-quality meals
-                    prepared with the finest ingredients while providing
-                    exceptional customer service and memorable dining
-                    experiences.
-                </p>
+                <img src="assets/icons/mission.png" alt="">
+                <div>
+                    <h3>Our Mission</h3>
+                    <p> To serve fresh, delicious, and high-quality meals
+                        prepared with the finest ingredients while providing
+                        exceptional customer service and memorable dining
+                        experiences.
+                    </p>
+                </div>
             </article>
+
             <article>
-                <h3>Our Vision</h3>
-                <p> To become the most trusted and loved restaurant by
-                    continuously delivering innovative flavors, outstanding
-                    hospitality, and a welcoming environment for every guest.
-                </p>
-                </article>
+                <img src="assets/icons/vision.png" alt="">
+                <div>
+                    <h3>Our Vision</h3>
+                    <p> To become the most trusted and loved restaurant by
+                        continuously delivering innovative flavors, outstanding
+                        hospitality, and a welcoming environment for every guest.
+                    </p>
+                </div>
+            </article>
         </div>
     </section>
 
     <!-- meet our chef section -->
 
-
-    
-    <hr>
-
     <section id="chefs">
-    <h2>Chef's Message</h2>
-    <div>
-        <article>
-            <img src="assets/images/" alt="" width="50">
-            <h3>Chef Arjun Kapoor</h3>
-            <h4>Head Chef</h4>
-            <p> Specializes in Italian cuisine with
-                10+ years of experience.
-            </p>
-            <div>
-                <img src="assets/icons/facebook.png" width="30">
-                <img src="assets/icons/instagram.png" width="30">
-                <img src="assets/icons/twitter.png" width="30">
-            </div>
-        </article>
 
-        <article>
-            <img src="assets/images/chef2.png" width="250">
-            <h3>Chef Neha Sharma</h3>
-            <h4>Sous Chef</h4>
-            <p> Expert in continental and fusion
-                dishes with a creative touch.
-            </p>
-            <div>
-                <img src="assets/icons/facebook.png" width="30">
-                <img src="assets/icons/instagram.png" width="30">
-                <img src="assets/icons/twitter.png" width="30">
-            </div>
-        </article>
+        <small>Meet Our Chefs</small>
 
-        <article>
-            <img src="assets/images/chef3.png" width="250">
-            <h3>Chef Rohan Mehta</h3>
-            <h4>Pizza Specialist</h4>
-            <p> Pizza artisan bringing authentic
-                flavors to every bite.
-            </p>
-            <div>
-                <img src="assets/icons/facebook.png" width="30">
-                <img src="assets/icons/instagram.png" width="30">
-                <img src="assets/icons/twitter.png" width="30">
-            </div>
-        </article>
-    </div>
+        <h2>
+            The People Behind
+            <span>the Flavor</span>
+        </h2>
+
+        <div>
+            <article>
+                <img src="assets/images/chef1.png" alt="" width="50">
+                <h3>Chef Arjun Kapoor</h3>
+                <h4>Head Chef</h4>
+                <p> Specializes in Italian cuisine with
+                    10+ years of experience.
+                </p>
+                <div class="chef-social">
+                    <img src="assets/icons/facebook.png" width="30">
+                    <img src="assets/icons/instagram.png" width="30">
+                    <img src="assets/icons/twitter.png" width="30">
+                </div>
+            </article>
+
+            <article>
+                <img src="assets/images/chef2.png" width="250">
+                <h3>Chef Neha Sharma</h3>
+                <h4>Sous Chef</h4>
+                <p> Expert in continental and fusion
+                    dishes with a creative touch.
+                </p>
+                <div class="chef-social">
+                    <img src="assets/icons/facebook.png" width="30">
+                    <img src="assets/icons/instagram.png" width="30">
+                    <img src="assets/icons/twitter.png" width="30">
+                </div>
+            </article>
+
+            <article>
+                <img src="assets/images/chef3.png" width="250">
+                <h3>Chef Rohan Mehta</h3>
+                <h4>Pizza Specialist</h4>
+                <p> Pizza artisan bringing authentic
+                    flavors to every bite.
+                </p>
+                <div class="chef-social">
+                    <img src="assets/icons/facebook.png" width="30">
+                    <img src="assets/icons/instagram.png" width="30">
+                    <img src="assets/icons/twitter.png" width="30">
+                </div>
+            </article>
+        </div>
     </section>
-    <hr>
+
 
     <!--Restaurant's Stats-->
     <section id="statistics">
-    <h2>Restaurant Statistics</h2>
         <div>
             <article>
+                <img src="assets/icons/stat-star.png" alt="">
                 <h3>10+</h3>
                 <p>Years of Experience</p>
             </article>
+
             <article>
+                <img src="assets/icons/stat-customer.png" alt="">
                 <h3>50K+</h3>
                 <p>Happy Customers</p>
             </article>
             <article>
+                <img src="assets/icons/menu-stat.png" alt="">
                 <h3>100+</h3>
                 <p>Delicious Dishes</p>
             </article>
             <article>
+                <img src="assets/icons/stat-chef.png" alt="">
                 <h3>25+</h3>
                 <p>Expert Chefs</p>
             </article>
@@ -154,65 +208,66 @@
 
 
 
-        <footer>
-    <!-- Footer Logo Section -->
-    <section>
-        <img src="assets/images/logo.png" alt="BiteBox Logo" width="180">
-        <p>
-            Delicious food delivered to your doorstep.
-            Fresh, fast and tasty!
-        </p>
+    <footer>
+        <!-- Footer Logo Section -->
+        <section>
+            <img src="assets/images/logo.png" alt="BiteBox Logo" width="180">
+            <p>
+                Delicious food delivered to your doorstep.
+                Fresh, fast and tasty!
+            </p>
 
-        <a href="#"><img src="" alt="Facebook" width="35" height="35"></a>
-        <a href="#"><img src="" alt="Instagram" width="35" height="35"></a>
-        <a href="#"><img src="" alt="Twitter" width="35" height="35"></a>
-        <a href="#"><img src="" alt="YouTube" width="35" height="35"></a>
-    </section>
+            <a href="#"><img src="" alt="Facebook" width="35" height="35"></a>
+            <a href="#"><img src="" alt="Instagram" width="35" height="35"></a>
+            <a href="#"><img src="" alt="Twitter" width="35" height="35"></a>
+            <a href="#"><img src="" alt="YouTube" width="35" height="35"></a>
+        </section>
 
-    <!-- Quick Links -->
-    <section>
-        <h3></h3>
-        <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="menu.html">Menu/a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="contact.html">Contact</a></li>
-            <li><a href="care.html">Care</a></li>
-        </ul>
-    </section>
-    <hr>
-    <!-- Customer Service Section -->
-    <section>
-        <h3>Customer Service</h3>
-        <ul>
-            <li>Track Order</li>
-            <li>FAQs</li>
-            <li>Shipping Policy</li>
-            <li>Return Policy</li>
-            <li>Terms & Conditions</li>
-        </ul>
-    </section>
-    <hr>
+        <!-- Quick Links -->
+        <section>
+            <h3></h3>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu/a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="care.html">Care</a></li>
+            </ul>
+        </section>
+        <hr>
+        <!-- Customer Service Section -->
+        <section>
+            <h3>Customer Service</h3>
+            <ul>
+                <li>Track Order</li>
+                <li>FAQs</li>
+                <li>Shipping Policy</li>
+                <li>Return Policy</li>
+                <li>Terms & Conditions</li>
+            </ul>
+        </section>
+        <hr>
 
-    <!-- Contact Info -->
-    <section>  
-        <h3>Contact US</h3>
-        <p>📞 Phone :  +91 98765 43210 </p>
-        <p>✉ Email : contact@bitebox.com</p>
-        <p>📍 123 Food Street, Mumbai, Maharashtra 400001</p>
-    </section>
-    <hr>
+        <!-- Contact Info -->
+        <section>
+            <h3>Contact US</h3>
+            <p>📞 Phone : +91 98765 43210 </p>
+            <p>✉ Email : contact@bitebox.com</p>
+            <p>📍 123 Food Street, Mumbai, Maharashtra 400001</p>
+        </section>
+        <hr>
 
-    <section>
-        <h3>Payment Methods</h3>
-        <img src="assets/images/visa.png" alt="Visa" width="60">
-        <img src="assets/images/mastercard.png" alt="MasterCard" width="60">
-        <img src="assets/images/upi.png" alt="UPI" width="60">
-        <img src="assets/images/paytm.png"  alt="Paytm" width="60">
-    </section>
-    <hr>
+        <section>
+            <h3>Payment Methods</h3>
+            <img src="assets/images/visa.png" alt="Visa" width="60">
+            <img src="assets/images/mastercard.png" alt="MasterCard" width="60">
+            <img src="assets/images/upi.png" alt="UPI" width="60">
+            <img src="assets/images/paytm.png" alt="Paytm" width="60">
+        </section>
+        <hr>
 
-    <p>@ 2026 BiteBox</p>
-    
+        <p>@ 2026 BiteBox</p>
+
 </body>
+
 </html>
