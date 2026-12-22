@@ -1,27 +1,43 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Allura&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/contact.css">
     <title>Contact - BiteBox</title>
 </head>
+
 <body>
     <header>
-    <img src="assets/images/logo.png" alt="BiteBox Logo" width="150">
+        <img src="assets/images/logo.png" alt="BiteBox Logo" width="150" class="logo">
         <nav>
             <!-- Navigation -->
-            <a href="index.html">Home</a> |
-            <a href="menu.html">Menu</a> |
-            <a href="about.html">About</a> |
-            <a href="contact.html">Contact</a> |
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="about.html">About</a>
+            <a href="contact.html" class="active">Contact</a>
+            <a href="cart.html" class="cart-icon">
+                <span class="cart-wrapper">
+                    <img src="assets/icons/cart.png" alt="Cart Icon">
+                    <span id="cart-count">0</span>
+                </span>
+            </a>
+            <button type="button" id="theme-toggle" class="theme-toggle">
+                <span class="them-icon">☀</span>
+                <span class="them-text">DAY MODE</span>
+            </button>
         </nav>
     </header>
-
     <!--Contact Hero Section-->
     <section id="contact-hero">
         <div class="hero-content">
-            <h2>Contact Us</h2>
-            <p> We'd Love to Hear From You </p>
+            <h2>Contact <span>Us</span></h2>
+            <h3> We'd Love to Hear From You </h3>
             <hr>
             <p> Have a question, feedback, or special request?<br>
                 Our team at BiteBox is always ready to assist you.
@@ -37,14 +53,14 @@
         </div>
 
         <div class="contact-container">
-        <!-- Address Card -->
+            <!-- Address Card -->
             <article>
                 <img src="assets/icons/location-icon.png" alt="Location Icon" width="50px" height="50px">
                 <h3>Address</h3>
                 <p>
                     BiteBox Restaurant<br>
-                    123 Food Street,<br>
-                    Mumbai, Maharashtra<br>
+                    123 Food Street,
+                    Mumbai, Maharashtra
                     400001, India
                 </p>
             </article>
@@ -68,80 +84,70 @@
             <article>
                 <img src="assets/icons/support-icon.png" alt="Support Icon" width="50px" height="50px">
                 <h3>Follow Us</h3>
-                <a href="#"> <img src="assets/icons/facebook.png" width="30px" height="30px"> </a>
-                <a href="#"> <img src="assets/icons/ig.png" width="30px" height="30px"> </a>
-                <a href="#"> <img src="assets/icons/tweet.png" width="30px" height="30px"> </a>
-                <a href="#"> <img src="assets/icons/yt.png" width="30px" height="30px"></a>
+                <a href="#"> <img src="assets/icons/contact-facebook.png" width="30px" height="30px"> </a>
+                <a href="#"> <img src="assets/icons/contact-instagram.png" width="30px" height="30px"> </a>
+                <a href="#"> <img src="assets/icons/contact-twitter.png" width="30px" height="30px"> </a>
+                <a href="#"> <img src="assets/icons/contact-youtube.png" width="30px" height="30px"></a>
             </article>
         </div>
     </section>
 
     <!-- Business Hours Section -->
-    <section id="business-hours">
-        <div class="hours-container">
-        <!-- Business Hours -->
-            <article>
-                <img src="assets/icons/clock.png" alt="Clock Icon" width="50px" height="50px">
-                <div>
-                    <h2>Business Hours</h2>
+    <section id="contact-details">
+        <!-- Left Column -->
+        <div class="left-column">
+            <!-- Business Hours -->
+            <div class="business-card">
+                <h2>Business Hours</h2>
+                <hr>
+                <div class="business-content">
+                    <img src="assets/icons/clock.png" alt="Clock">
                     <table>
                         <tr>
                             <td>Monday – Friday</td>
                             <td>11:00 AM – 11:00 PM</td>
                         </tr>
-                        <r>
+                        <tr>
                             <td>Saturday</td>
                             <td>10:00 AM – 12:00 AM</td>
-                        </r>
+                        </tr>
                         <tr>
                             <td>Sunday</td>
                             <td>10:00 AM – 10:00 PM</td>
                         </tr>
                     </table>
                 </div>
-            </article>
-            <!-- Catering Information -->
-            <article>
-                <img src="assets/icons/calendar.png" width="30px" height="30px">
-                <h3>Planning a Special Event?</h3>
-                <p>
-                    We also offer catering services for birthday parties,
-                    family gatherings, corporate meetings, and special events.
-                </p>
-                <a href="#">Contact Us</a>
-            </article>
+            </div>
+
+            <div class="event-card">
+                <img src="assets/icons/calendar.png" alt="Calendar">
+                <div>
+                    <h3>Planning a special event?</h3>
+                    <p>
+                        We also offer catering services for parties,
+                        events and corporate meetings.
+                    </p>
+                    <a href="#">Contact Us</a>
+                </div>
+            </div>
         </div>
-    </section>
-
-    <h2>Customer Registration & Order Form</h2>
-
-    <section id="contact-form">
-        <div class="section-title">
-            <h4>Send Us a Message</h4>
-            <h2>We'd Love to Hear From You</h2>
-            <p>
-                Fill out the form below, and our team will get back to you as soon as possible.
-            </p>
+        <!-- Right Column -->
+        <div class="right-column">
+            <h2>Send Us a Message</h2>
+            <hr>
+            <form>
+                <div class="form-row">
+                    <input type="text" placeholder="Your Name" name="name">
+                    <input type="email" placeholder="Your Email" name="email">
+                </div>
+                <div class="form-row">
+                    <input type="tel" placeholder="Phone Number" name="phone">
+                    <input type="text" placeholder="Subject" name="subject">
+                </div>
+                <textarea placeholder="Your Message" name="message"></textarea>
+                <button class="contact-form-button" type="submit">Send Message ✈</button>
+            </form>
         </div>
-        
-        <form action="#" method="post">
-        <h3>Customer Information</h3>
-
-        <label for="fullname">Full Name</label>
-        <input type="text" class="fullname" id="fullname" placeholder="Enter your full name">
-
-        <label for="email">Email Address</label>
-        <input type="email" id="email" class="email" placeholder="Enter Your Email Address">
-
-        <label for="phone">Phone Number</label>
-        <input type="tel" id="phone" class="phone" placeholder="Enter your phone number">
-
-        <label for="subject">Subject</label>
-        <input type="text" id="subject" placeholder="Enter the subject">
-
-        <label for="message">Message</label>
-        <textarea id="message" rows="6" placeholder="Write your message here"></textarea>
-    </form>
     </section>
 
     <!-- Google Maps Section -->
@@ -153,77 +159,14 @@
                 Locate BiteBox on Google Maps and visit us for a delightful dining experience.
             </p>
         </div>
-    <iframe
-        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3768.019786814624!2d72.9502261!3d19.194338099999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7b92e8437d15b%3A0x8b55216ca2b2ebe9!2sI.T.VEDANT!5e0!3m2!1sen!2sin!4v1785401144688!5m2!1sen!2sin"
-        width="100%"
-        height="450"
-        style="border:0;"
-        loading="lazy"
-        allowfullscreen>
-    </iframe>
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3768.019786814624!2d72.9502261!3d19.194338099999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7b92e8437d15b%3A0x8b55216ca2b2ebe9!2sI.T.VEDANT!5e0!3m2!1sen!2sin!4v1785401144688!5m2!1sen!2sin"
+            width="100%" height="450" style="border:0;" loading="lazy" allowfullscreen>
+        </iframe>
     </section>
 
 
-    <footer>
-    <!-- Footer Logo Section -->
-    <section>
-        <img src="assets/images/logo.png" alt="BiteBox Logo" width="180">
-        <p>
-            Delicious food delivered to your doorstep.
-            Fresh, fast and tasty!
-        </p>
-
-        <a href="#"><img src="" alt="Facebook" width="35" height="35"></a>
-        <a href="#"><img src="" alt="Instagram" width="35" height="35"></a>
-        <a href="#"><img src="" alt="Twitter" width="35" height="35"></a>
-        <a href="#"><img src="" alt="YouTube" width="35" height="35"></a>
-    </section>
-
-    <!-- Quick Links -->
-    <section>
-        <h3></h3>
-        <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="menu.html">Menu/a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="contact.html">Contact</a></li>
-            <li><a href="care.html">Care</a></li>
-        </ul>
-    </section>
-    <hr>
-    <!-- Customer Service Section -->
-    <section>
-        <h3>Customer Service</h3>
-        <ul>
-            <li>Track Order</li>
-            <li>FAQs</li>
-            <li>Shipping Policy</li>
-            <li>Return Policy</li>
-            <li>Terms & Conditions</li>
-        </ul>
-    </section>
-    <hr>
-
-    <!-- Contact Info -->
-    <section>  
-        <h3>Contact US</h3>
-        <p>📞 Phone :  +91 98765 43210 </p>
-        <p>✉ Email : contact@bitebox.com</p>
-        <p>📍 123 Food Street, Mumbai, Maharashtra 400001</p>
-    </section>
-    <hr>
-
-    <section>
-        <h3>Payment Methods</h3>
-        <img src="assets/images/visa.png" alt="Visa" width="60">
-        <img src="assets/images/mastercard.png" alt="MasterCard" width="60">
-        <img src="assets/images/upi.png" alt="UPI" width="60">
-        <img src="assets/images/paytm.png"  alt="Paytm" width="60">
-    </section>
-    <hr>
-
-    <p>@ 2026 BiteBox</p>
-    </footer>
 
 </body>
+
 </html>
